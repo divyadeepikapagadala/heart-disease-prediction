@@ -12,4 +12,4 @@ Heart disease prediction using Logistic Regression, Decision Tree and Random For
 Run: python heart_project.py
 
 ## Author
-Divya Deepika Pagadala
+GnanaDeepika Pagadala
